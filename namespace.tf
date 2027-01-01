@@ -1,5 +1,5 @@
 
-resource "kubernetes_namespace" "mmanagement" {
+resource "kubernetes_namespace" "management" {
   depends_on = [
     aws_eks_cluster.main,
     aws_eks_node_group.main,
