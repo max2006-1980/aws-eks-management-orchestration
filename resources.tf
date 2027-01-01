@@ -2,7 +2,7 @@
 ###  ---  Application  ---  ###
 module "httpd" {
   source = "./modules/httpd"
-  depends_on = [kubernetes_namespace.migration]
+  depends_on = [kubernetes_namespace.management]
 
   name   = "httpd-server"
   image = "virtapp/apache:7f6c4bf4-3-6"
@@ -25,18 +25,13 @@ module "keda" {
   depends_on = [module.kong]
 }
 
-module "langgraph" {
-  source = "./modules/langgraph"
+module "rancher" {
+  source = "./modules/rancher"
   depends_on = [
     module.keda,
     module.argo-events
   ]
 }
-
-#module "ingress" {
-#  source = "./modules/ingress"
-#  depends_on = [module.vault]
-#}
 
 
 
