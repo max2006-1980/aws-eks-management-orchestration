@@ -1,4 +1,5 @@
 
+
 resource "kubernetes_ingress_v1" "ingress_route_vault" {
   metadata {
     name      = "ingress-route-vault"
