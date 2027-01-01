@@ -1,9 +1,8 @@
 
-
-resource "kubernetes_ingress_v1" "ingress_route_vault" {
+esource "kubernetes_ingress_v1" "ingress_route_rancher" {
   metadata {
-    name      = "ingress-route-vault"
-    namespace = "vault"
+    name      = "ingress-route-rancher"
+    namespace = "cattle-system"
 
     annotations = {
       "konghq.com/strip-path" = "false"
@@ -14,12 +13,12 @@ resource "kubernetes_ingress_v1" "ingress_route_vault" {
     ingress_class_name = "kong"
 
     tls {
-      hosts       = ["vault.crypterio.co"]
+      hosts       = ["console.appflex.io"]
       secret_name = "crt"
     }
 
     rule {
-      host = "vault.crypterio.co"
+      host = "console.appflex.io"
 
       http {
         path {
@@ -28,10 +27,10 @@ resource "kubernetes_ingress_v1" "ingress_route_vault" {
 
           backend {
             service {
-              name = "vault-ui"
+              name = "rancher"
 
               port {
-                number = 8200
+                number = 80
               }
             }
           }
@@ -40,4 +39,3 @@ resource "kubernetes_ingress_v1" "ingress_route_vault" {
     }
   }
 }
-
