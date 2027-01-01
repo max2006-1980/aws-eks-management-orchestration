@@ -1,4 +1,4 @@
-<img width="1920" height="1345" alt="image" src="https://github.com/user-attachments/assets/a2a4cc33-b1c0-4a73-ae08-1538df6d1348" />
+<img width="1200" height="672" alt="image" src="https://github.com/user-attachments/assets/81ad4f14-7fdb-4359-8bea-ec693a4383e3" />
 
 
 ## AWS | Agent Infrastructure
