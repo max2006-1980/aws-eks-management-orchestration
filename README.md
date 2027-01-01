@@ -3,7 +3,7 @@
 
 
 ## AWS | Management Infrastructure
-OneUptime is an open-source monitoring and observability platform that helps DevOps and SRE teams monitor applications and infrastructure, detect outages, send alerts, manage incidents, and publish service status pages
+Rancher is a Kubernetes management platform developed by SUSE. It provides a centralized interface to deploy, manage, monitor, and control multiple Kubernetes clusters from one place.The architecture is an AWS cloud-native, multi-cluster Kubernetes platform combining centralized cluster management, API Gateway, event-driven automation, and dynamic autoscaling.
 
 
 
