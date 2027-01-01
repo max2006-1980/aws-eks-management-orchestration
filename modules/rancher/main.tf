@@ -16,7 +16,7 @@ resource "helm_release" "rancher" {
 
   values = [
     yamlencode({
-      hostname         = "rancher.crypterio.co"
+      hostname         = "console.appflex.io"
       replicas         = 3
       bootstrapPassword = var.rancher_bootstrap_password
 
