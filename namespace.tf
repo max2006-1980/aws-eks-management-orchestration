@@ -1,5 +1,5 @@
 
-resource "kubernetes_namespace" "migration" {
+resource "kubernetes_namespace" "mmanagement" {
   depends_on = [
     aws_eks_cluster.main,
     aws_eks_node_group.main,
@@ -8,7 +8,7 @@ resource "kubernetes_namespace" "migration" {
   ]
 
   metadata {
-    name = "migration"
+    name = "management"
     labels = {
       "app.kubernetes.io/managed-by" = "terraform"
     }
