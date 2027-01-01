@@ -1,7 +1,8 @@
-<img width="1200" height="672" alt="image" src="https://github.com/user-attachments/assets/81ad4f14-7fdb-4359-8bea-ec693a4383e3" />
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/03f91550-c37e-46e9-8481-5b242f8c2f74" />
 
 
-## AWS | Agent Infrastructure
+
+## AWS | Management Infrastructure
 OneUptime is an open-source monitoring and observability platform that helps DevOps and SRE teams monitor applications and infrastructure, detect outages, send alerts, manage incidents, and publish service status pages
 
 
